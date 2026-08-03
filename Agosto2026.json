@@ -1,1 +1,65 @@
-
+[
+  {
+    "vdiMin": 0,
+    "vdiMax": 15,
+    "gnd": 75,
+    "profundidad": 15,
+    "objeto": "Clavo / Hierro",
+    "estado": "Muy Oxidado",
+    "origen": "oficial"
+  },
+  {
+    "vdiMin": 10,
+    "vdiMax": 22,
+    "gnd": 70,
+    "profundidad": 10,
+    "objeto": "Papel Aluminio",
+    "estado": "Poco Oxidado",
+    "origen": "oficial"
+  },
+  {
+    "vdiMin": 42,
+    "vdiMax": 50,
+    "gnd": 75,
+    "profundidad": 8,
+    "objeto": "Corcholata",
+    "estado": "Limpio",
+    "origen": "oficial"
+  },
+  {
+    "vdiMin": 52,
+    "vdiMax": 60,
+    "gnd": 60,
+    "profundidad": 12,
+    "objeto": "Anillo",
+    "estado": "Limpio",
+    "origen": "oficial"
+  },
+  {
+    "vdiMin": 74,
+    "vdiMax": 78,
+    "gnd": 85,
+    "profundidad": 15,
+    "objeto": "Corcholata",
+    "estado": "Muy Oxidado",
+    "origen": "oficial"
+  },
+  {
+    "vdiMin": 75,
+    "vdiMax": 78,
+    "gnd": 50,
+    "profundidad": 8,
+    "objeto": "Moneda Cobre",
+    "estado": "Limpio",
+    "origen": "oficial"
+  },
+  {
+    "vdiMin": 82,
+    "vdiMax": 88,
+    "gnd": 55,
+    "profundidad": 12,
+    "objeto": "Moneda Plata",
+    "estado": "Limpio",
+    "origen": "oficial"
+  }
+]
