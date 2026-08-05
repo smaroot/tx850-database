@@ -1,19 +1,12 @@
 {
-    "version_actual": "6.3.1",
-    "ultima_version": "6.3.1",
-    "fecha_publicacion": "2026-08-05",
-    "historial": [
-        {
-            "version": "6.3.1",
-            "fecha": "2026-08-05",
-            "tipo": "fix",
-            "descripcion": "Corrección de errores de carga JavaScript."
-        },
-        {
-            "version": "6.3.0",
-            "fecha": "2026-08-01",
-            "tipo": "minor",
-            "descripcion": "Análisis con VDI, GND y sensibilidad."
-        }
-    ]
+  "versionActual": "1.0.0",
+  "versiones": [
+    {
+      "version": "1.0.0",
+      "fecha": "2026-08-05",
+      "registros": 7,
+      "novedades": "Primera versión oficial de la Base de Datos TX-850.",
+      "baseDatos": "https://raw.githubusercontent.com/TU_USUARIO/TU_REPOSITORIO/main/base_oficial_v1.0.0.json"
+    }
+  ]
 }
