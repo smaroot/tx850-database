@@ -1,8 +1,19 @@
-[
-  {
-    "version": "1.0",
-    "fecha": "Agosto 2026",
-    "novedades": "Base de datos oficial inicial para el Tianxun TX-850.",
-    "url": "https://raw.githubusercontent.com/smaroot/tx850-database/refs/heads/main/Agosto2026.json"
-  }
-]
+{
+    "version_actual": "6.3.1",
+    "ultima_version": "6.3.1",
+    "fecha_publicacion": "2026-08-05",
+    "historial": [
+        {
+            "version": "6.3.1",
+            "fecha": "2026-08-05",
+            "tipo": "fix",
+            "descripcion": "Corrección de errores de carga JavaScript."
+        },
+        {
+            "version": "6.3.0",
+            "fecha": "2026-08-01",
+            "tipo": "minor",
+            "descripcion": "Análisis con VDI, GND y sensibilidad."
+        }
+    ]
+}
