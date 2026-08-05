@@ -1,65 +1,112 @@
 [
-  {
-    "vdiMin": 0,
-    "vdiMax": 15,
-    "gnd": 75,
-    "profundidad": 15,
-    "objeto": "Clavo / Hierro",
-    "estado": "Muy Oxidado",
-    "origen": "oficial"
-  },
-  {
-    "vdiMin": 10,
-    "vdiMax": 22,
-    "gnd": 70,
-    "profundidad": 10,
-    "objeto": "Papel Aluminio",
-    "estado": "Poco Oxidado",
-    "origen": "oficial"
-  },
-  {
-    "vdiMin": 42,
-    "vdiMax": 50,
-    "gnd": 75,
-    "profundidad": 8,
-    "objeto": "Corcholata",
-    "estado": "Limpio",
-    "origen": "oficial"
-  },
-  {
-    "vdiMin": 52,
-    "vdiMax": 60,
-    "gnd": 60,
-    "profundidad": 12,
-    "objeto": "Anillo",
-    "estado": "Limpio",
-    "origen": "oficial"
-  },
-  {
-    "vdiMin": 74,
-    "vdiMax": 78,
-    "gnd": 85,
-    "profundidad": 15,
-    "objeto": "Corcholata",
-    "estado": "Muy Oxidado",
-    "origen": "oficial"
-  },
-  {
-    "vdiMin": 75,
-    "vdiMax": 78,
-    "gnd": 50,
-    "profundidad": 8,
-    "objeto": "Moneda Cobre",
-    "estado": "Limpio",
-    "origen": "oficial"
-  },
-  {
-    "vdiMin": 82,
-    "vdiMax": 88,
-    "gnd": 55,
-    "profundidad": 12,
-    "objeto": "Moneda Plata",
-    "estado": "Limpio",
-    "origen": "oficial"
-  }
+        {
+            "id": 1,
+            "objeto": "Moneda de cobre",
+            "vdi_min": 70,
+            "vdi_max": 82,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        },
+        {
+            "id": 2,
+            "objeto": "Moneda de plata",
+            "vdi_min": 82,
+            "vdi_max": 95,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        },
+        {
+            "id": 3,
+            "objeto": "Clavo ferroso",
+            "vdi_min": 10,
+            "vdi_max": 35,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        },
+        {
+            "id": 4,
+            "objeto": "Anillo de oro",
+            "vdi_min": 45,
+            "vdi_max": 75,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        },
+        {
+            "id": 5,
+            "objeto": "Aluminio pequeño",
+            "vdi_min": 35,
+            "vdi_max": 65,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        },
+        {
+            "id": 6,
+            "objeto": "Botón de latón",
+            "vdi_min": 60,
+            "vdi_max": 85,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        },
+        {
+            "id": 7,
+            "objeto": "Plomo",
+            "vdi_min": 45,
+            "vdi_max": 70,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        },
+        {
+            "id": 8,
+            "objeto": "Hierro grande",
+            "vdi_min": 0,
+            "vdi_max": 25,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        },
+        {
+            "id": 9,
+            "objeto": "Ficha de cobre",
+            "vdi_min": 65,
+            "vdi_max": 88,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        },
+        {
+            "id": 10,
+            "objeto": "Pieza de bronce",
+            "vdi_min": 55,
+            "vdi_max": 90,
+            "gnd_min": 1,
+            "gnd_max": 6,
+            "sensibilidad_min": 50,
+            "sensibilidad_max": 100,
+            "profundidad_estimada": "10-30 cm"
+        }
 ]
