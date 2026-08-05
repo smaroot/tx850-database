@@ -1,28 +1,25 @@
+{
+  "versiones": [
     {
       "version": "1.0.0",
       "fecha": "2025-12-01",
       "registros": 7,
-      "novedades": "Versión inicial con objetos básicos (monedas, clavos, aluminio).",
-      "baseDatos": "https://raw.githubusercontent.com/smaroot/tx850-database/refs/heads/main/base_v1.0.0.json"
+      "novedades": "Versión inicial con objetos básicos.",
+      "baseDatos": "https://raw.githubusercontent.com/smaroot/tx850-database/main/base_v1.0.0.json"
     },
     {
       "version": "1.1.0",
       "fecha": "2026-01-15",
       "registros": 15,
-      "novedades": "Añadidos anillos de plata y bronce. Mejora en rangos VDI para monedas.",
-      "baseDatos": "https://raw.githubusercontent.com/smaroot/tx850-database/refs/heads/main/base_v1.1.0.json"
-    },
-    {
-      "version": "1.2.0",
-      "fecha": "2026-03-20",
-      "registros": 23,
-      "novedades": "Incluye objetos de plomo, estaño y nuevos estados de oxidación.",
-      "baseDatos": "https://raw.githubusercontent.com/smaroot/tx850-database/refs/heads/main/base_v1.2.0.json"
+      "novedades": "Añadidos anillos de plata y bronce.",
+      "baseDatos": "https://raw.githubusercontent.com/smaroot/tx850-database/main/base_v1.1.0.json"
     },
     {
       "version": "2.0.0",
       "fecha": "2026-08-05",
       "registros": 35,
-      "novedades": "Gran actualización: soporte para múltiples mineralizaciones, nuevos objetos históricos.",
-      "baseDatos": "https://raw.githubusercontent.com/smaroot/tx850-database/refs/heads/main/Agosto2026.json"
+      "novedades": "Gran actualización con objetos históricos.",
+      "baseDatos": "https://raw.githubusercontent.com/smaroot/tx850-database/main/Agosto2026.json"
     }
+  ]
+}
