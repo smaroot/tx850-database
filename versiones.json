@@ -19,7 +19,7 @@
       "fecha": "2026-08-05",
       "registros": 35,
       "novedades": "Gran actualización con objetos históricos.",
-      "baseDatos": "https://raw.githubusercontent.com/smaroot/tx850-database/main/Agosto2026.json"
+      "baseDatos": "https://raw.githubusercontent.com/smaroot/tx850-database/refs/heads/main/base_oficial_v3.2.1.json"
     }
   ]
 }
