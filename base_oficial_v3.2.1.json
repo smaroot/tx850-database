@@ -1,0 +1,42 @@
+[
+  {
+    "vdiMin": 80,
+    "vdiMax": 81,
+    "gnd": 81,
+    "profundidad": 6,
+    "sensibilidad": 80,
+    "objeto": "Corcholata",
+    "estado": "Muy Oxidado",
+    "origen": "oficial"
+  },
+  {
+    "vdiMin": 55,
+    "vdiMax": 57,
+    "gnd": 81,
+    "profundidad": 7,
+    "sensibilidad": 80,
+    "objeto": "Anillo",
+    "estado": "Limpio",
+    "origen": "oficial"
+  },
+  {
+    "vdiMin": 58,
+    "vdiMax": 62,
+    "gnd": 81,
+    "profundidad": 10,
+    "sensibilidad": 80,
+    "objeto": "Papel Aluminio",
+    "estado": "Limpio",
+    "origen": "oficial"
+  },
+  {
+    "vdiMin": 72,
+    "vdiMax": 78,
+    "gnd": 81,
+    "profundidad": 8,
+    "sensibilidad": 80,
+    "objeto": "Corcholata",
+    "estado": "Poco Oxidado",
+    "origen": "oficial"
+  }
+]
